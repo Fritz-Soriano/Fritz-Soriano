@@ -33,7 +33,7 @@
 ---
 
 ## 🌐 Connect with Me
-📧 [Email](mailto:rf.soriano08@gmail.com) · 🐙 [GitHub](https://github.com/<Fritz-Soriano>)
+📧 [Email](mailto:rf.soriano08@gmail.com) · 🐙 [GitHub](https://github.com/Fritz-Soriano)
 
 
 
